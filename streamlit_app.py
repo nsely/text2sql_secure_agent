@@ -120,28 +120,23 @@ def main():
         api_key = None
         base_url = None
         if provider == "anthropic":
-            api_key = os.environ.get("ANTHROPIC_API_KEY") or st.text_input(
-                "Clé API Anthropic", type="password",
-                help="Non stockée : utilisée uniquement pour cette session. "
-                     "Obtenir une clé : console.anthropic.com",
-            )
+            api_key = st.secrets.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_API_KEY")
+            if not api_key:
+                api_key = st.text_input("Clé API Anthropic", type="password")
+                
         elif provider == "groq":
-            api_key = os.environ.get("GROQ_API_KEY") or st.text_input(
-                "Clé API Groq", type="password",
-                help="Gratuite avec limites : console.groq.com",
-            )
+            api_key = st.secrets.get("GROQ_API_KEY") or os.environ.get("GROQ_API_KEY")
+            if not api_key:
+                api_key = st.text_input("Clé API Groq", type="password")
+                
         elif provider == "gemini":
-            api_key = os.environ.get("GEMINI_API_KEY") or st.text_input(
-                "Clé API Gemini", type="password",
-                help="Offre gratuite disponible : aistudio.google.com/apikey",
-            )
+            api_key = st.secrets.get("GEMINI_API_KEY") or os.environ.get("GEMINI_API_KEY")
+            if not api_key:
+                api_key = st.text_input("Clé API Gemini", type="password")
+                
         elif provider == "ollama":
             base_url = st.text_input("URL du serveur Ollama", value="http://localhost:11434")
-            st.caption(
-                "💡 100% gratuit et local. Nécessite Ollama installé "
-                "([ollama.com](https://ollama.com)) et un modèle téléchargé : "
-                f"`ollama pull {model}`"
-            )
+            st.caption("💡 100% gratuit et local.")
 
         st.divider()
         db_id = st.selectbox("Base de données (schéma Spider réel)", list(DATABASES.keys()),
