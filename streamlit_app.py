@@ -120,17 +120,17 @@ def main():
         api_key = None
         base_url = None
         if provider == "anthropic":
-            api_key = st.secrets.get("ANTHROPIC_API_KEY") or os.environ.get("ANTHROPIC_API_KEY")
+            api_key = os.environ.get("ANTHROPIC_API_KEY") or st.secrets.get("ANTHROPIC_API_KEY")
             if not api_key:
                 api_key = st.text_input("Clé API Anthropic", type="password")
                 
         elif provider == "groq":
-            api_key = st.secrets.get("GROQ_API_KEY") or os.environ.get("GROQ_API_KEY")
+            api_key = os.environ.get("GROQ_API_KEY") or st.secrets.get("GROQ_API_KEY")
             if not api_key:
                 api_key = st.text_input("Clé API Groq", type="password")
                 
         elif provider == "gemini":
-            api_key = st.secrets.get("GEMINI_API_KEY") or os.environ.get("GEMINI_API_KEY")
+            api_key =  os.environ.get("GEMINI_API_KEY") or st.secrets.get("GEMINI_API_KEY")
             if not api_key:
                 api_key = st.text_input("Clé API Gemini", type="password")
                 
