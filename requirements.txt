@@ -1,0 +1,19 @@
+# --- Agent LLM ---
+# anthropic : requis uniquement si vous utilisez le backend "anthropic"
+#             (les backends "ollama" et "groq"/compatibles OpenAI n'en ont pas besoin,
+#              ils utilisent uniquement 'requests')
+anthropic>=0.116.0
+requests>=2.31.0
+
+# --- Interface utilisateur ---
+streamlit>=1.38.0
+pandas>=2.2.0
+
+# --- Sécurité SQL (validation syntaxique, AST) ---
+sqlglot>=25.0.0
+
+# --- Utilitaires ---
+python-dotenv>=1.0.0
+
+# --- Tests ---
+pytest>=8.0.0

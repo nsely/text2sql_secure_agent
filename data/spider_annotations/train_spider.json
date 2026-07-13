@@ -1,0 +1,4527 @@
+[
+ {
+  "db_id": "farm",
+  "query": "SELECT count(*) FROM farm",
+  "query_toks": [
+   "SELECT",
+   "count",
+   "(",
+   "*",
+   ")",
+   "FROM",
+   "farm"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "count",
+   "(",
+   "*",
+   ")",
+   "from",
+   "farm"
+  ],
+  "question": "How many farms are there?",
+  "question_toks": [
+   "How",
+   "many",
+   "farms",
+   "are",
+   "there",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      1
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      3,
+      [
+       0,
+       [
+        0,
+        0,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT count(*) FROM farm",
+  "query_toks": [
+   "SELECT",
+   "count",
+   "(",
+   "*",
+   ")",
+   "FROM",
+   "farm"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "count",
+   "(",
+   "*",
+   ")",
+   "from",
+   "farm"
+  ],
+  "question": "Count the number of farms.",
+  "question_toks": [
+   "Count",
+   "the",
+   "number",
+   "of",
+   "farms",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      1
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      3,
+      [
+       0,
+       [
+        0,
+        0,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Total_Horses FROM farm ORDER BY Total_Horses ASC",
+  "query_toks": [
+   "SELECT",
+   "Total_Horses",
+   "FROM",
+   "farm",
+   "ORDER",
+   "BY",
+   "Total_Horses",
+   "ASC"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "total_horses",
+   "from",
+   "farm",
+   "order",
+   "by",
+   "total_horses",
+   "asc"
+  ],
+  "question": "List the total number of horses on farms in ascending order.",
+  "question_toks": [
+   "List",
+   "the",
+   "total",
+   "number",
+   "of",
+   "horses",
+   "on",
+   "farms",
+   "in",
+   "ascending",
+   "order",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      1
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        9,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [
+    "asc",
+    [
+     [
+      0,
+      [
+       0,
+       9,
+       false
+      ],
+      null
+     ]
+    ]
+   ],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Total_Horses FROM farm ORDER BY Total_Horses ASC",
+  "query_toks": [
+   "SELECT",
+   "Total_Horses",
+   "FROM",
+   "farm",
+   "ORDER",
+   "BY",
+   "Total_Horses",
+   "ASC"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "total_horses",
+   "from",
+   "farm",
+   "order",
+   "by",
+   "total_horses",
+   "asc"
+  ],
+  "question": "What is the total horses record for each farm, sorted ascending?",
+  "question_toks": [
+   "What",
+   "is",
+   "the",
+   "total",
+   "horses",
+   "record",
+   "for",
+   "each",
+   "farm",
+   ",",
+   "sorted",
+   "ascending",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      1
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        9,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [
+    "asc",
+    [
+     [
+      0,
+      [
+       0,
+       9,
+       false
+      ],
+      null
+     ]
+    ]
+   ],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Hosts FROM farm_competition WHERE Theme !=  'Aliens'",
+  "query_toks": [
+   "SELECT",
+   "Hosts",
+   "FROM",
+   "farm_competition",
+   "WHERE",
+   "Theme",
+   "!",
+   "=",
+   "'Aliens",
+   "'"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "hosts",
+   "from",
+   "farm_competition",
+   "where",
+   "theme",
+   "!",
+   "=",
+   "value"
+  ],
+  "question": "What are the hosts of competitions whose theme is not \"Aliens\"?",
+  "question_toks": [
+   "What",
+   "are",
+   "the",
+   "hosts",
+   "of",
+   "competitions",
+   "whose",
+   "theme",
+   "is",
+   "not",
+   "``",
+   "Aliens",
+   "''",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      2
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        21,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [
+    [
+     false,
+     7,
+     [
+      0,
+      [
+       0,
+       19,
+       false
+      ],
+      null
+     ],
+     "\"Aliens\"",
+     null
+    ]
+   ],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Hosts FROM farm_competition WHERE Theme !=  'Aliens'",
+  "query_toks": [
+   "SELECT",
+   "Hosts",
+   "FROM",
+   "farm_competition",
+   "WHERE",
+   "Theme",
+   "!",
+   "=",
+   "'Aliens",
+   "'"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "hosts",
+   "from",
+   "farm_competition",
+   "where",
+   "theme",
+   "!",
+   "=",
+   "value"
+  ],
+  "question": "Return the hosts of competitions for which the theme is not Aliens?",
+  "question_toks": [
+   "Return",
+   "the",
+   "hosts",
+   "of",
+   "competitions",
+   "for",
+   "which",
+   "the",
+   "theme",
+   "is",
+   "not",
+   "Aliens",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      2
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        21,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [
+    [
+     false,
+     7,
+     [
+      0,
+      [
+       0,
+       19,
+       false
+      ],
+      null
+     ],
+     "\"Aliens\"",
+     null
+    ]
+   ],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Theme FROM farm_competition ORDER BY YEAR ASC",
+  "query_toks": [
+   "SELECT",
+   "Theme",
+   "FROM",
+   "farm_competition",
+   "ORDER",
+   "BY",
+   "YEAR",
+   "ASC"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "theme",
+   "from",
+   "farm_competition",
+   "order",
+   "by",
+   "year",
+   "asc"
+  ],
+  "question": "What are the themes of farm competitions sorted by year in ascending order?",
+  "question_toks": [
+   "What",
+   "are",
+   "the",
+   "themes",
+   "of",
+   "farm",
+   "competitions",
+   "sorted",
+   "by",
+   "year",
+   "in",
+   "ascending",
+   "order",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      2
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        19,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [
+    "asc",
+    [
+     [
+      0,
+      [
+       0,
+       18,
+       false
+      ],
+      null
+     ]
+    ]
+   ],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Theme FROM farm_competition ORDER BY YEAR ASC",
+  "query_toks": [
+   "SELECT",
+   "Theme",
+   "FROM",
+   "farm_competition",
+   "ORDER",
+   "BY",
+   "YEAR",
+   "ASC"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "theme",
+   "from",
+   "farm_competition",
+   "order",
+   "by",
+   "year",
+   "asc"
+  ],
+  "question": "Return the themes of farm competitions, sorted by year ascending.",
+  "question_toks": [
+   "Return",
+   "the",
+   "themes",
+   "of",
+   "farm",
+   "competitions",
+   ",",
+   "sorted",
+   "by",
+   "year",
+   "ascending",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      2
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        19,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [
+    "asc",
+    [
+     [
+      0,
+      [
+       0,
+       18,
+       false
+      ],
+      null
+     ]
+    ]
+   ],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT avg(Working_Horses) FROM farm WHERE Total_Horses  >  5000",
+  "query_toks": [
+   "SELECT",
+   "avg",
+   "(",
+   "Working_Horses",
+   ")",
+   "FROM",
+   "farm",
+   "WHERE",
+   "Total_Horses",
+   ">",
+   "5000"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "avg",
+   "(",
+   "working_horses",
+   ")",
+   "from",
+   "farm",
+   "where",
+   "total_horses",
+   ">",
+   "value"
+  ],
+  "question": "What is the average number of working horses of farms with more than 5000 total number of horses?",
+  "question_toks": [
+   "What",
+   "is",
+   "the",
+   "average",
+   "number",
+   "of",
+   "working",
+   "horses",
+   "of",
+   "farms",
+   "with",
+   "more",
+   "than",
+   "5000",
+   "total",
+   "number",
+   "of",
+   "horses",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      1
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      5,
+      [
+       0,
+       [
+        0,
+        10,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [
+    [
+     false,
+     3,
+     [
+      0,
+      [
+       0,
+       9,
+       false
+      ],
+      null
+     ],
+     5000.0,
+     null
+    ]
+   ],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT avg(Working_Horses) FROM farm WHERE Total_Horses  >  5000",
+  "query_toks": [
+   "SELECT",
+   "avg",
+   "(",
+   "Working_Horses",
+   ")",
+   "FROM",
+   "farm",
+   "WHERE",
+   "Total_Horses",
+   ">",
+   "5000"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "avg",
+   "(",
+   "working_horses",
+   ")",
+   "from",
+   "farm",
+   "where",
+   "total_horses",
+   ">",
+   "value"
+  ],
+  "question": "Give the average number of working horses on farms with more than 5000 total horses.",
+  "question_toks": [
+   "Give",
+   "the",
+   "average",
+   "number",
+   "of",
+   "working",
+   "horses",
+   "on",
+   "farms",
+   "with",
+   "more",
+   "than",
+   "5000",
+   "total",
+   "horses",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      1
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      5,
+      [
+       0,
+       [
+        0,
+        10,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [
+    [
+     false,
+     3,
+     [
+      0,
+      [
+       0,
+       9,
+       false
+      ],
+      null
+     ],
+     5000.0,
+     null
+    ]
+   ],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT max(Cows) ,  min(Cows) FROM farm",
+  "query_toks": [
+   "SELECT",
+   "max",
+   "(",
+   "Cows",
+   ")",
+   ",",
+   "min",
+   "(",
+   "Cows",
+   ")",
+   "FROM",
+   "farm"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "max",
+   "(",
+   "cows",
+   ")",
+   ",",
+   "min",
+   "(",
+   "cows",
+   ")",
+   "from",
+   "farm"
+  ],
+  "question": "What are the maximum and minimum number of cows across all farms.",
+  "question_toks": [
+   "What",
+   "are",
+   "the",
+   "maximum",
+   "and",
+   "minimum",
+   "number",
+   "of",
+   "cows",
+   "across",
+   "all",
+   "farms",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      1
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      1,
+      [
+       0,
+       [
+        0,
+        14,
+        false
+       ],
+       null
+      ]
+     ],
+     [
+      2,
+      [
+       0,
+       [
+        0,
+        14,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT max(Cows) ,  min(Cows) FROM farm",
+  "query_toks": [
+   "SELECT",
+   "max",
+   "(",
+   "Cows",
+   ")",
+   ",",
+   "min",
+   "(",
+   "Cows",
+   ")",
+   "FROM",
+   "farm"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "max",
+   "(",
+   "cows",
+   ")",
+   ",",
+   "min",
+   "(",
+   "cows",
+   ")",
+   "from",
+   "farm"
+  ],
+  "question": "Return the maximum and minimum number of cows across all farms.",
+  "question_toks": [
+   "Return",
+   "the",
+   "maximum",
+   "and",
+   "minimum",
+   "number",
+   "of",
+   "cows",
+   "across",
+   "all",
+   "farms",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      1
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      1,
+      [
+       0,
+       [
+        0,
+        14,
+        false
+       ],
+       null
+      ]
+     ],
+     [
+      2,
+      [
+       0,
+       [
+        0,
+        14,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT count(DISTINCT Status) FROM city",
+  "query_toks": [
+   "SELECT",
+   "count",
+   "(",
+   "DISTINCT",
+   "Status",
+   ")",
+   "FROM",
+   "city"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "count",
+   "(",
+   "distinct",
+   "status",
+   ")",
+   "from",
+   "city"
+  ],
+  "question": "How many different statuses do cities have?",
+  "question_toks": [
+   "How",
+   "many",
+   "different",
+   "statuses",
+   "do",
+   "cities",
+   "have",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      3,
+      [
+       0,
+       [
+        0,
+        3,
+        true
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT count(DISTINCT Status) FROM city",
+  "query_toks": [
+   "SELECT",
+   "count",
+   "(",
+   "DISTINCT",
+   "Status",
+   ")",
+   "FROM",
+   "city"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "count",
+   "(",
+   "distinct",
+   "status",
+   ")",
+   "from",
+   "city"
+  ],
+  "question": "Count the number of different statuses.",
+  "question_toks": [
+   "Count",
+   "the",
+   "number",
+   "of",
+   "different",
+   "statuses",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      3,
+      [
+       0,
+       [
+        0,
+        3,
+        true
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Official_Name FROM city ORDER BY Population DESC",
+  "query_toks": [
+   "SELECT",
+   "Official_Name",
+   "FROM",
+   "city",
+   "ORDER",
+   "BY",
+   "Population",
+   "DESC"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "official_name",
+   "from",
+   "city",
+   "order",
+   "by",
+   "population",
+   "desc"
+  ],
+  "question": "List official names of cities in descending order of population.",
+  "question_toks": [
+   "List",
+   "official",
+   "names",
+   "of",
+   "cities",
+   "in",
+   "descending",
+   "order",
+   "of",
+   "population",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        2,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [
+    "desc",
+    [
+     [
+      0,
+      [
+       0,
+       5,
+       false
+      ],
+      null
+     ]
+    ]
+   ],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Official_Name FROM city ORDER BY Population DESC",
+  "query_toks": [
+   "SELECT",
+   "Official_Name",
+   "FROM",
+   "city",
+   "ORDER",
+   "BY",
+   "Population",
+   "DESC"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "official_name",
+   "from",
+   "city",
+   "order",
+   "by",
+   "population",
+   "desc"
+  ],
+  "question": "What are the official names of cities, ordered descending by population?",
+  "question_toks": [
+   "What",
+   "are",
+   "the",
+   "official",
+   "names",
+   "of",
+   "cities",
+   ",",
+   "ordered",
+   "descending",
+   "by",
+   "population",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        2,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [
+    "desc",
+    [
+     [
+      0,
+      [
+       0,
+       5,
+       false
+      ],
+      null
+     ]
+    ]
+   ],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Official_Name ,  Status FROM city ORDER BY Population DESC LIMIT 1",
+  "query_toks": [
+   "SELECT",
+   "Official_Name",
+   ",",
+   "Status",
+   "FROM",
+   "city",
+   "ORDER",
+   "BY",
+   "Population",
+   "DESC",
+   "LIMIT",
+   "1"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "official_name",
+   ",",
+   "status",
+   "from",
+   "city",
+   "order",
+   "by",
+   "population",
+   "desc",
+   "limit",
+   "value"
+  ],
+  "question": "List the official name and status of the city with the largest population.",
+  "question_toks": [
+   "List",
+   "the",
+   "official",
+   "name",
+   "and",
+   "status",
+   "of",
+   "the",
+   "city",
+   "with",
+   "the",
+   "largest",
+   "population",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        2,
+        false
+       ],
+       null
+      ]
+     ],
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        3,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [
+    "desc",
+    [
+     [
+      0,
+      [
+       0,
+       5,
+       false
+      ],
+      null
+     ]
+    ]
+   ],
+   "limit": 1,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Official_Name ,  Status FROM city ORDER BY Population DESC LIMIT 1",
+  "query_toks": [
+   "SELECT",
+   "Official_Name",
+   ",",
+   "Status",
+   "FROM",
+   "city",
+   "ORDER",
+   "BY",
+   "Population",
+   "DESC",
+   "LIMIT",
+   "1"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "official_name",
+   ",",
+   "status",
+   "from",
+   "city",
+   "order",
+   "by",
+   "population",
+   "desc",
+   "limit",
+   "value"
+  ],
+  "question": "What is the official name and status of the city with the most residents?",
+  "question_toks": [
+   "What",
+   "is",
+   "the",
+   "official",
+   "name",
+   "and",
+   "status",
+   "of",
+   "the",
+   "city",
+   "with",
+   "the",
+   "most",
+   "residents",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        2,
+        false
+       ],
+       null
+      ]
+     ],
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        3,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [
+    "desc",
+    [
+     [
+      0,
+      [
+       0,
+       5,
+       false
+      ],
+      null
+     ]
+    ]
+   ],
+   "limit": 1,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT T2.Year ,  T1.Official_Name FROM city AS T1 JOIN farm_competition AS T2 ON T1.City_ID  =  T2.Host_city_ID",
+  "query_toks": [
+   "SELECT",
+   "T2.Year",
+   ",",
+   "T1.Official_Name",
+   "FROM",
+   "city",
+   "AS",
+   "T1",
+   "JOIN",
+   "farm_competition",
+   "AS",
+   "T2",
+   "ON",
+   "T1.City_ID",
+   "=",
+   "T2.Host_city_ID"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "t2",
+   ".",
+   "year",
+   ",",
+   "t1",
+   ".",
+   "official_name",
+   "from",
+   "city",
+   "as",
+   "t1",
+   "join",
+   "farm_competition",
+   "as",
+   "t2",
+   "on",
+   "t1",
+   ".",
+   "city_id",
+   "=",
+   "t2",
+   ".",
+   "host_city_id"
+  ],
+  "question": "Show the years and the official names of the host cities of competitions.",
+  "question_toks": [
+   "Show",
+   "the",
+   "years",
+   "and",
+   "the",
+   "official",
+   "names",
+   "of",
+   "the",
+   "host",
+   "cities",
+   "of",
+   "competitions",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ],
+     [
+      "table_unit",
+      2
+     ]
+    ],
+    "conds": [
+     [
+      false,
+      2,
+      [
+       0,
+       [
+        0,
+        1,
+        false
+       ],
+       null
+      ],
+      [
+       0,
+       20,
+       false
+      ],
+      null
+     ]
+    ]
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        18,
+        false
+       ],
+       null
+      ]
+     ],
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        2,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT T2.Year ,  T1.Official_Name FROM city AS T1 JOIN farm_competition AS T2 ON T1.City_ID  =  T2.Host_city_ID",
+  "query_toks": [
+   "SELECT",
+   "T2.Year",
+   ",",
+   "T1.Official_Name",
+   "FROM",
+   "city",
+   "AS",
+   "T1",
+   "JOIN",
+   "farm_competition",
+   "AS",
+   "T2",
+   "ON",
+   "T1.City_ID",
+   "=",
+   "T2.Host_city_ID"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "t2",
+   ".",
+   "year",
+   ",",
+   "t1",
+   ".",
+   "official_name",
+   "from",
+   "city",
+   "as",
+   "t1",
+   "join",
+   "farm_competition",
+   "as",
+   "t2",
+   "on",
+   "t1",
+   ".",
+   "city_id",
+   "=",
+   "t2",
+   ".",
+   "host_city_id"
+  ],
+  "question": "Give the years and official names of the cities of each competition.",
+  "question_toks": [
+   "Give",
+   "the",
+   "years",
+   "and",
+   "official",
+   "names",
+   "of",
+   "the",
+   "cities",
+   "of",
+   "each",
+   "competition",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ],
+     [
+      "table_unit",
+      2
+     ]
+    ],
+    "conds": [
+     [
+      false,
+      2,
+      [
+       0,
+       [
+        0,
+        1,
+        false
+       ],
+       null
+      ],
+      [
+       0,
+       20,
+       false
+      ],
+      null
+     ]
+    ]
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        18,
+        false
+       ],
+       null
+      ]
+     ],
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        2,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT T1.Official_Name FROM city AS T1 JOIN farm_competition AS T2 ON T1.City_ID  =  T2.Host_city_ID GROUP BY T2.Host_city_ID HAVING COUNT(*)  >  1",
+  "query_toks": [
+   "SELECT",
+   "T1.Official_Name",
+   "FROM",
+   "city",
+   "AS",
+   "T1",
+   "JOIN",
+   "farm_competition",
+   "AS",
+   "T2",
+   "ON",
+   "T1.City_ID",
+   "=",
+   "T2.Host_city_ID",
+   "GROUP",
+   "BY",
+   "T2.Host_city_ID",
+   "HAVING",
+   "COUNT",
+   "(",
+   "*",
+   ")",
+   ">",
+   "1"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "t1",
+   ".",
+   "official_name",
+   "from",
+   "city",
+   "as",
+   "t1",
+   "join",
+   "farm_competition",
+   "as",
+   "t2",
+   "on",
+   "t1",
+   ".",
+   "city_id",
+   "=",
+   "t2",
+   ".",
+   "host_city_id",
+   "group",
+   "by",
+   "t2",
+   ".",
+   "host_city_id",
+   "having",
+   "count",
+   "(",
+   "*",
+   ")",
+   ">",
+   "value"
+  ],
+  "question": "Show the official names of the cities that have hosted more than one competition.",
+  "question_toks": [
+   "Show",
+   "the",
+   "official",
+   "names",
+   "of",
+   "the",
+   "cities",
+   "that",
+   "have",
+   "hosted",
+   "more",
+   "than",
+   "one",
+   "competition",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ],
+     [
+      "table_unit",
+      2
+     ]
+    ],
+    "conds": [
+     [
+      false,
+      2,
+      [
+       0,
+       [
+        0,
+        1,
+        false
+       ],
+       null
+      ],
+      [
+       0,
+       20,
+       false
+      ],
+      null
+     ]
+    ]
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        2,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [
+    [
+     0,
+     20,
+     false
+    ]
+   ],
+   "having": [
+    [
+     false,
+     3,
+     [
+      0,
+      [
+       3,
+       0,
+       false
+      ],
+      null
+     ],
+     1.0,
+     null
+    ]
+   ],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT T1.Official_Name FROM city AS T1 JOIN farm_competition AS T2 ON T1.City_ID  =  T2.Host_city_ID GROUP BY T2.Host_city_ID HAVING COUNT(*)  >  1",
+  "query_toks": [
+   "SELECT",
+   "T1.Official_Name",
+   "FROM",
+   "city",
+   "AS",
+   "T1",
+   "JOIN",
+   "farm_competition",
+   "AS",
+   "T2",
+   "ON",
+   "T1.City_ID",
+   "=",
+   "T2.Host_city_ID",
+   "GROUP",
+   "BY",
+   "T2.Host_city_ID",
+   "HAVING",
+   "COUNT",
+   "(",
+   "*",
+   ")",
+   ">",
+   "1"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "t1",
+   ".",
+   "official_name",
+   "from",
+   "city",
+   "as",
+   "t1",
+   "join",
+   "farm_competition",
+   "as",
+   "t2",
+   "on",
+   "t1",
+   ".",
+   "city_id",
+   "=",
+   "t2",
+   ".",
+   "host_city_id",
+   "group",
+   "by",
+   "t2",
+   ".",
+   "host_city_id",
+   "having",
+   "count",
+   "(",
+   "*",
+   ")",
+   ">",
+   "value"
+  ],
+  "question": "What are the official names of cities that have hosted more than one competition?",
+  "question_toks": [
+   "What",
+   "are",
+   "the",
+   "official",
+   "names",
+   "of",
+   "cities",
+   "that",
+   "have",
+   "hosted",
+   "more",
+   "than",
+   "one",
+   "competition",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ],
+     [
+      "table_unit",
+      2
+     ]
+    ],
+    "conds": [
+     [
+      false,
+      2,
+      [
+       0,
+       [
+        0,
+        1,
+        false
+       ],
+       null
+      ],
+      [
+       0,
+       20,
+       false
+      ],
+      null
+     ]
+    ]
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        2,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [
+    [
+     0,
+     20,
+     false
+    ]
+   ],
+   "having": [
+    [
+     false,
+     3,
+     [
+      0,
+      [
+       3,
+       0,
+       false
+      ],
+      null
+     ],
+     1.0,
+     null
+    ]
+   ],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT T1.Status FROM city AS T1 JOIN farm_competition AS T2 ON T1.City_ID  =  T2.Host_city_ID GROUP BY T2.Host_city_ID ORDER BY COUNT(*) DESC LIMIT 1",
+  "query_toks": [
+   "SELECT",
+   "T1.Status",
+   "FROM",
+   "city",
+   "AS",
+   "T1",
+   "JOIN",
+   "farm_competition",
+   "AS",
+   "T2",
+   "ON",
+   "T1.City_ID",
+   "=",
+   "T2.Host_city_ID",
+   "GROUP",
+   "BY",
+   "T2.Host_city_ID",
+   "ORDER",
+   "BY",
+   "COUNT",
+   "(",
+   "*",
+   ")",
+   "DESC",
+   "LIMIT",
+   "1"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "t1",
+   ".",
+   "status",
+   "from",
+   "city",
+   "as",
+   "t1",
+   "join",
+   "farm_competition",
+   "as",
+   "t2",
+   "on",
+   "t1",
+   ".",
+   "city_id",
+   "=",
+   "t2",
+   ".",
+   "host_city_id",
+   "group",
+   "by",
+   "t2",
+   ".",
+   "host_city_id",
+   "order",
+   "by",
+   "count",
+   "(",
+   "*",
+   ")",
+   "desc",
+   "limit",
+   "value"
+  ],
+  "question": "Show the status of the city that has hosted the greatest number of competitions.",
+  "question_toks": [
+   "Show",
+   "the",
+   "status",
+   "of",
+   "the",
+   "city",
+   "that",
+   "has",
+   "hosted",
+   "the",
+   "greatest",
+   "number",
+   "of",
+   "competitions",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ],
+     [
+      "table_unit",
+      2
+     ]
+    ],
+    "conds": [
+     [
+      false,
+      2,
+      [
+       0,
+       [
+        0,
+        1,
+        false
+       ],
+       null
+      ],
+      [
+       0,
+       20,
+       false
+      ],
+      null
+     ]
+    ]
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        3,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [
+    [
+     0,
+     20,
+     false
+    ]
+   ],
+   "having": [],
+   "orderBy": [
+    "desc",
+    [
+     [
+      0,
+      [
+       3,
+       0,
+       false
+      ],
+      null
+     ]
+    ]
+   ],
+   "limit": 1,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT T1.Status FROM city AS T1 JOIN farm_competition AS T2 ON T1.City_ID  =  T2.Host_city_ID GROUP BY T2.Host_city_ID ORDER BY COUNT(*) DESC LIMIT 1",
+  "query_toks": [
+   "SELECT",
+   "T1.Status",
+   "FROM",
+   "city",
+   "AS",
+   "T1",
+   "JOIN",
+   "farm_competition",
+   "AS",
+   "T2",
+   "ON",
+   "T1.City_ID",
+   "=",
+   "T2.Host_city_ID",
+   "GROUP",
+   "BY",
+   "T2.Host_city_ID",
+   "ORDER",
+   "BY",
+   "COUNT",
+   "(",
+   "*",
+   ")",
+   "DESC",
+   "LIMIT",
+   "1"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "t1",
+   ".",
+   "status",
+   "from",
+   "city",
+   "as",
+   "t1",
+   "join",
+   "farm_competition",
+   "as",
+   "t2",
+   "on",
+   "t1",
+   ".",
+   "city_id",
+   "=",
+   "t2",
+   ".",
+   "host_city_id",
+   "group",
+   "by",
+   "t2",
+   ".",
+   "host_city_id",
+   "order",
+   "by",
+   "count",
+   "(",
+   "*",
+   ")",
+   "desc",
+   "limit",
+   "value"
+  ],
+  "question": "What is the status of the city that has hosted the most competitions?",
+  "question_toks": [
+   "What",
+   "is",
+   "the",
+   "status",
+   "of",
+   "the",
+   "city",
+   "that",
+   "has",
+   "hosted",
+   "the",
+   "most",
+   "competitions",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ],
+     [
+      "table_unit",
+      2
+     ]
+    ],
+    "conds": [
+     [
+      false,
+      2,
+      [
+       0,
+       [
+        0,
+        1,
+        false
+       ],
+       null
+      ],
+      [
+       0,
+       20,
+       false
+      ],
+      null
+     ]
+    ]
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        3,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [
+    [
+     0,
+     20,
+     false
+    ]
+   ],
+   "having": [],
+   "orderBy": [
+    "desc",
+    [
+     [
+      0,
+      [
+       3,
+       0,
+       false
+      ],
+      null
+     ]
+    ]
+   ],
+   "limit": 1,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT T2.Theme FROM city AS T1 JOIN farm_competition AS T2 ON T1.City_ID  =  T2.Host_city_ID WHERE T1.Population  >  1000",
+  "query_toks": [
+   "SELECT",
+   "T2.Theme",
+   "FROM",
+   "city",
+   "AS",
+   "T1",
+   "JOIN",
+   "farm_competition",
+   "AS",
+   "T2",
+   "ON",
+   "T1.City_ID",
+   "=",
+   "T2.Host_city_ID",
+   "WHERE",
+   "T1.Population",
+   ">",
+   "1000"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "t2",
+   ".",
+   "theme",
+   "from",
+   "city",
+   "as",
+   "t1",
+   "join",
+   "farm_competition",
+   "as",
+   "t2",
+   "on",
+   "t1",
+   ".",
+   "city_id",
+   "=",
+   "t2",
+   ".",
+   "host_city_id",
+   "where",
+   "t1",
+   ".",
+   "population",
+   ">",
+   "value"
+  ],
+  "question": "Please show the themes of competitions with host cities having populations larger than 1000.",
+  "question_toks": [
+   "Please",
+   "show",
+   "the",
+   "themes",
+   "of",
+   "competitions",
+   "with",
+   "host",
+   "cities",
+   "having",
+   "populations",
+   "larger",
+   "than",
+   "1000",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ],
+     [
+      "table_unit",
+      2
+     ]
+    ],
+    "conds": [
+     [
+      false,
+      2,
+      [
+       0,
+       [
+        0,
+        1,
+        false
+       ],
+       null
+      ],
+      [
+       0,
+       20,
+       false
+      ],
+      null
+     ]
+    ]
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        19,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [
+    [
+     false,
+     3,
+     [
+      0,
+      [
+       0,
+       5,
+       false
+      ],
+      null
+     ],
+     1000.0,
+     null
+    ]
+   ],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT T2.Theme FROM city AS T1 JOIN farm_competition AS T2 ON T1.City_ID  =  T2.Host_city_ID WHERE T1.Population  >  1000",
+  "query_toks": [
+   "SELECT",
+   "T2.Theme",
+   "FROM",
+   "city",
+   "AS",
+   "T1",
+   "JOIN",
+   "farm_competition",
+   "AS",
+   "T2",
+   "ON",
+   "T1.City_ID",
+   "=",
+   "T2.Host_city_ID",
+   "WHERE",
+   "T1.Population",
+   ">",
+   "1000"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "t2",
+   ".",
+   "theme",
+   "from",
+   "city",
+   "as",
+   "t1",
+   "join",
+   "farm_competition",
+   "as",
+   "t2",
+   "on",
+   "t1",
+   ".",
+   "city_id",
+   "=",
+   "t2",
+   ".",
+   "host_city_id",
+   "where",
+   "t1",
+   ".",
+   "population",
+   ">",
+   "value"
+  ],
+  "question": "What are the themes of competitions that have corresponding host cities with more than 1000 residents?",
+  "question_toks": [
+   "What",
+   "are",
+   "the",
+   "themes",
+   "of",
+   "competitions",
+   "that",
+   "have",
+   "corresponding",
+   "host",
+   "cities",
+   "with",
+   "more",
+   "than",
+   "1000",
+   "residents",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ],
+     [
+      "table_unit",
+      2
+     ]
+    ],
+    "conds": [
+     [
+      false,
+      2,
+      [
+       0,
+       [
+        0,
+        1,
+        false
+       ],
+       null
+      ],
+      [
+       0,
+       20,
+       false
+      ],
+      null
+     ]
+    ]
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        19,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [
+    [
+     false,
+     3,
+     [
+      0,
+      [
+       0,
+       5,
+       false
+      ],
+      null
+     ],
+     1000.0,
+     null
+    ]
+   ],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Status ,  avg(Population) FROM city GROUP BY Status",
+  "query_toks": [
+   "SELECT",
+   "Status",
+   ",",
+   "avg",
+   "(",
+   "Population",
+   ")",
+   "FROM",
+   "city",
+   "GROUP",
+   "BY",
+   "Status"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "status",
+   ",",
+   "avg",
+   "(",
+   "population",
+   ")",
+   "from",
+   "city",
+   "group",
+   "by",
+   "status"
+  ],
+  "question": "Please show the different statuses of cities and the average population of cities with each status.",
+  "question_toks": [
+   "Please",
+   "show",
+   "the",
+   "different",
+   "statuses",
+   "of",
+   "cities",
+   "and",
+   "the",
+   "average",
+   "population",
+   "of",
+   "cities",
+   "with",
+   "each",
+   "status",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        3,
+        false
+       ],
+       null
+      ]
+     ],
+     [
+      5,
+      [
+       0,
+       [
+        0,
+        5,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [
+    [
+     0,
+     3,
+     false
+    ]
+   ],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Status ,  avg(Population) FROM city GROUP BY Status",
+  "query_toks": [
+   "SELECT",
+   "Status",
+   ",",
+   "avg",
+   "(",
+   "Population",
+   ")",
+   "FROM",
+   "city",
+   "GROUP",
+   "BY",
+   "Status"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "status",
+   ",",
+   "avg",
+   "(",
+   "population",
+   ")",
+   "from",
+   "city",
+   "group",
+   "by",
+   "status"
+  ],
+  "question": "What are the statuses and average populations of each city?",
+  "question_toks": [
+   "What",
+   "are",
+   "the",
+   "statuses",
+   "and",
+   "average",
+   "populations",
+   "of",
+   "each",
+   "city",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        3,
+        false
+       ],
+       null
+      ]
+     ],
+     [
+      5,
+      [
+       0,
+       [
+        0,
+        5,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [
+    [
+     0,
+     3,
+     false
+    ]
+   ],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Status FROM city GROUP BY Status ORDER BY COUNT(*) ASC",
+  "query_toks": [
+   "SELECT",
+   "Status",
+   "FROM",
+   "city",
+   "GROUP",
+   "BY",
+   "Status",
+   "ORDER",
+   "BY",
+   "COUNT",
+   "(",
+   "*",
+   ")",
+   "ASC"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "status",
+   "from",
+   "city",
+   "group",
+   "by",
+   "status",
+   "order",
+   "by",
+   "count",
+   "(",
+   "*",
+   ")",
+   "asc"
+  ],
+  "question": "Please show the different statuses, ordered by the number of cities that have each.",
+  "question_toks": [
+   "Please",
+   "show",
+   "the",
+   "different",
+   "statuses",
+   ",",
+   "ordered",
+   "by",
+   "the",
+   "number",
+   "of",
+   "cities",
+   "that",
+   "have",
+   "each",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        3,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [
+    [
+     0,
+     3,
+     false
+    ]
+   ],
+   "having": [],
+   "orderBy": [
+    "asc",
+    [
+     [
+      0,
+      [
+       3,
+       0,
+       false
+      ],
+      null
+     ]
+    ]
+   ],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Status FROM city GROUP BY Status ORDER BY COUNT(*) ASC",
+  "query_toks": [
+   "SELECT",
+   "Status",
+   "FROM",
+   "city",
+   "GROUP",
+   "BY",
+   "Status",
+   "ORDER",
+   "BY",
+   "COUNT",
+   "(",
+   "*",
+   ")",
+   "ASC"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "status",
+   "from",
+   "city",
+   "group",
+   "by",
+   "status",
+   "order",
+   "by",
+   "count",
+   "(",
+   "*",
+   ")",
+   "asc"
+  ],
+  "question": "Return the different statuses of cities, ascending by frequency.",
+  "question_toks": [
+   "Return",
+   "the",
+   "different",
+   "statuses",
+   "of",
+   "cities",
+   ",",
+   "ascending",
+   "by",
+   "frequency",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        3,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [
+    [
+     0,
+     3,
+     false
+    ]
+   ],
+   "having": [],
+   "orderBy": [
+    "asc",
+    [
+     [
+      0,
+      [
+       3,
+       0,
+       false
+      ],
+      null
+     ]
+    ]
+   ],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Status FROM city GROUP BY Status ORDER BY COUNT(*) DESC LIMIT 1",
+  "query_toks": [
+   "SELECT",
+   "Status",
+   "FROM",
+   "city",
+   "GROUP",
+   "BY",
+   "Status",
+   "ORDER",
+   "BY",
+   "COUNT",
+   "(",
+   "*",
+   ")",
+   "DESC",
+   "LIMIT",
+   "1"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "status",
+   "from",
+   "city",
+   "group",
+   "by",
+   "status",
+   "order",
+   "by",
+   "count",
+   "(",
+   "*",
+   ")",
+   "desc",
+   "limit",
+   "value"
+  ],
+  "question": "List the most common type of Status across cities.",
+  "question_toks": [
+   "List",
+   "the",
+   "most",
+   "common",
+   "type",
+   "of",
+   "Status",
+   "across",
+   "cities",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        3,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [
+    [
+     0,
+     3,
+     false
+    ]
+   ],
+   "having": [],
+   "orderBy": [
+    "desc",
+    [
+     [
+      0,
+      [
+       3,
+       0,
+       false
+      ],
+      null
+     ]
+    ]
+   ],
+   "limit": 1,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Status FROM city GROUP BY Status ORDER BY COUNT(*) DESC LIMIT 1",
+  "query_toks": [
+   "SELECT",
+   "Status",
+   "FROM",
+   "city",
+   "GROUP",
+   "BY",
+   "Status",
+   "ORDER",
+   "BY",
+   "COUNT",
+   "(",
+   "*",
+   ")",
+   "DESC",
+   "LIMIT",
+   "1"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "status",
+   "from",
+   "city",
+   "group",
+   "by",
+   "status",
+   "order",
+   "by",
+   "count",
+   "(",
+   "*",
+   ")",
+   "desc",
+   "limit",
+   "value"
+  ],
+  "question": "What is the most common status across all cities?",
+  "question_toks": [
+   "What",
+   "is",
+   "the",
+   "most",
+   "common",
+   "status",
+   "across",
+   "all",
+   "cities",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        3,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [],
+   "groupBy": [
+    [
+     0,
+     3,
+     false
+    ]
+   ],
+   "having": [],
+   "orderBy": [
+    "desc",
+    [
+     [
+      0,
+      [
+       3,
+       0,
+       false
+      ],
+      null
+     ]
+    ]
+   ],
+   "limit": 1,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Official_Name FROM city WHERE City_ID NOT IN (SELECT Host_city_ID FROM farm_competition)",
+  "query_toks": [
+   "SELECT",
+   "Official_Name",
+   "FROM",
+   "city",
+   "WHERE",
+   "City_ID",
+   "NOT",
+   "IN",
+   "(",
+   "SELECT",
+   "Host_city_ID",
+   "FROM",
+   "farm_competition",
+   ")"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "official_name",
+   "from",
+   "city",
+   "where",
+   "city_id",
+   "not",
+   "in",
+   "(",
+   "select",
+   "host_city_id",
+   "from",
+   "farm_competition",
+   ")"
+  ],
+  "question": "List the official names of cities that have not held any competition.",
+  "question_toks": [
+   "List",
+   "the",
+   "official",
+   "names",
+   "of",
+   "cities",
+   "that",
+   "have",
+   "not",
+   "held",
+   "any",
+   "competition",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        2,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [
+    [
+     true,
+     8,
+     [
+      0,
+      [
+       0,
+       1,
+       false
+      ],
+      null
+     ],
+     {
+      "from": {
+       "table_units": [
+        [
+         "table_unit",
+         2
+        ]
+       ],
+       "conds": []
+      },
+      "select": [
+       false,
+       [
+        [
+         0,
+         [
+          0,
+          [
+           0,
+           20,
+           false
+          ],
+          null
+         ]
+        ]
+       ]
+      ],
+      "where": [],
+      "groupBy": [],
+      "having": [],
+      "orderBy": [],
+      "limit": null,
+      "intersect": null,
+      "union": null,
+      "except": null
+     },
+     null
+    ]
+   ],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Official_Name FROM city WHERE City_ID NOT IN (SELECT Host_city_ID FROM farm_competition)",
+  "query_toks": [
+   "SELECT",
+   "Official_Name",
+   "FROM",
+   "city",
+   "WHERE",
+   "City_ID",
+   "NOT",
+   "IN",
+   "(",
+   "SELECT",
+   "Host_city_ID",
+   "FROM",
+   "farm_competition",
+   ")"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "official_name",
+   "from",
+   "city",
+   "where",
+   "city_id",
+   "not",
+   "in",
+   "(",
+   "select",
+   "host_city_id",
+   "from",
+   "farm_competition",
+   ")"
+  ],
+  "question": "What are the official names of cities that have not hosted a farm competition?",
+  "question_toks": [
+   "What",
+   "are",
+   "the",
+   "official",
+   "names",
+   "of",
+   "cities",
+   "that",
+   "have",
+   "not",
+   "hosted",
+   "a",
+   "farm",
+   "competition",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        2,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [
+    [
+     true,
+     8,
+     [
+      0,
+      [
+       0,
+       1,
+       false
+      ],
+      null
+     ],
+     {
+      "from": {
+       "table_units": [
+        [
+         "table_unit",
+         2
+        ]
+       ],
+       "conds": []
+      },
+      "select": [
+       false,
+       [
+        [
+         0,
+         [
+          0,
+          [
+           0,
+           20,
+           false
+          ],
+          null
+         ]
+        ]
+       ]
+      ],
+      "where": [],
+      "groupBy": [],
+      "having": [],
+      "orderBy": [],
+      "limit": null,
+      "intersect": null,
+      "union": null,
+      "except": null
+     },
+     null
+    ]
+   ],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Status FROM city WHERE Population  >  1500 INTERSECT SELECT Status FROM city WHERE Population  <  500",
+  "query_toks": [
+   "SELECT",
+   "Status",
+   "FROM",
+   "city",
+   "WHERE",
+   "Population",
+   ">",
+   "1500",
+   "INTERSECT",
+   "SELECT",
+   "Status",
+   "FROM",
+   "city",
+   "WHERE",
+   "Population",
+   "<",
+   "500"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "status",
+   "from",
+   "city",
+   "where",
+   "population",
+   ">",
+   "value",
+   "intersect",
+   "select",
+   "status",
+   "from",
+   "city",
+   "where",
+   "population",
+   "<",
+   "value"
+  ],
+  "question": "Show the status shared by cities with population bigger than 1500 and smaller than 500.",
+  "question_toks": [
+   "Show",
+   "the",
+   "status",
+   "shared",
+   "by",
+   "cities",
+   "with",
+   "population",
+   "bigger",
+   "than",
+   "1500",
+   "and",
+   "smaller",
+   "than",
+   "500",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        3,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [
+    [
+     false,
+     3,
+     [
+      0,
+      [
+       0,
+       5,
+       false
+      ],
+      null
+     ],
+     1500.0,
+     null
+    ]
+   ],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": {
+    "from": {
+     "table_units": [
+      [
+       "table_unit",
+       0
+      ]
+     ],
+     "conds": []
+    },
+    "select": [
+     false,
+     [
+      [
+       0,
+       [
+        0,
+        [
+         0,
+         3,
+         false
+        ],
+        null
+       ]
+      ]
+     ]
+    ],
+    "where": [
+     [
+      false,
+      4,
+      [
+       0,
+       [
+        0,
+        5,
+        false
+       ],
+       null
+      ],
+      500.0,
+      null
+     ]
+    ],
+    "groupBy": [],
+    "having": [],
+    "orderBy": [],
+    "limit": null,
+    "intersect": null,
+    "union": null,
+    "except": null
+   },
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Status FROM city WHERE Population  >  1500 INTERSECT SELECT Status FROM city WHERE Population  <  500",
+  "query_toks": [
+   "SELECT",
+   "Status",
+   "FROM",
+   "city",
+   "WHERE",
+   "Population",
+   ">",
+   "1500",
+   "INTERSECT",
+   "SELECT",
+   "Status",
+   "FROM",
+   "city",
+   "WHERE",
+   "Population",
+   "<",
+   "500"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "status",
+   "from",
+   "city",
+   "where",
+   "population",
+   ">",
+   "value",
+   "intersect",
+   "select",
+   "status",
+   "from",
+   "city",
+   "where",
+   "population",
+   "<",
+   "value"
+  ],
+  "question": "Which statuses correspond to both cities that have a population over 1500 and cities that have a population lower than 500?",
+  "question_toks": [
+   "Which",
+   "statuses",
+   "correspond",
+   "to",
+   "both",
+   "cities",
+   "that",
+   "have",
+   "a",
+   "population",
+   "over",
+   "1500",
+   "and",
+   "cities",
+   "that",
+   "have",
+   "a",
+   "population",
+   "lower",
+   "than",
+   "500",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        3,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [
+    [
+     false,
+     3,
+     [
+      0,
+      [
+       0,
+       5,
+       false
+      ],
+      null
+     ],
+     1500.0,
+     null
+    ]
+   ],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": {
+    "from": {
+     "table_units": [
+      [
+       "table_unit",
+       0
+      ]
+     ],
+     "conds": []
+    },
+    "select": [
+     false,
+     [
+      [
+       0,
+       [
+        0,
+        [
+         0,
+         3,
+         false
+        ],
+        null
+       ]
+      ]
+     ]
+    ],
+    "where": [
+     [
+      false,
+      4,
+      [
+       0,
+       [
+        0,
+        5,
+        false
+       ],
+       null
+      ],
+      500.0,
+      null
+     ]
+    ],
+    "groupBy": [],
+    "having": [],
+    "orderBy": [],
+    "limit": null,
+    "intersect": null,
+    "union": null,
+    "except": null
+   },
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Official_Name FROM city WHERE Population  >  1500 OR Population  <  500",
+  "query_toks": [
+   "SELECT",
+   "Official_Name",
+   "FROM",
+   "city",
+   "WHERE",
+   "Population",
+   ">",
+   "1500",
+   "OR",
+   "Population",
+   "<",
+   "500"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "official_name",
+   "from",
+   "city",
+   "where",
+   "population",
+   ">",
+   "value",
+   "or",
+   "population",
+   "<",
+   "value"
+  ],
+  "question": "Find the official names of cities with population bigger than 1500 or smaller than 500.",
+  "question_toks": [
+   "Find",
+   "the",
+   "official",
+   "names",
+   "of",
+   "cities",
+   "with",
+   "population",
+   "bigger",
+   "than",
+   "1500",
+   "or",
+   "smaller",
+   "than",
+   "500",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        2,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [
+    [
+     false,
+     3,
+     [
+      0,
+      [
+       0,
+       5,
+       false
+      ],
+      null
+     ],
+     1500.0,
+     null
+    ],
+    "or",
+    [
+     false,
+     4,
+     [
+      0,
+      [
+       0,
+       5,
+       false
+      ],
+      null
+     ],
+     500.0,
+     null
+    ]
+   ],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Official_Name FROM city WHERE Population  >  1500 OR Population  <  500",
+  "query_toks": [
+   "SELECT",
+   "Official_Name",
+   "FROM",
+   "city",
+   "WHERE",
+   "Population",
+   ">",
+   "1500",
+   "OR",
+   "Population",
+   "<",
+   "500"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "official_name",
+   "from",
+   "city",
+   "where",
+   "population",
+   ">",
+   "value",
+   "or",
+   "population",
+   "<",
+   "value"
+  ],
+  "question": "What are the official names of cities that have population over 1500 or less than 500?",
+  "question_toks": [
+   "What",
+   "are",
+   "the",
+   "official",
+   "names",
+   "of",
+   "cities",
+   "that",
+   "have",
+   "population",
+   "over",
+   "1500",
+   "or",
+   "less",
+   "than",
+   "500",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        2,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [
+    [
+     false,
+     3,
+     [
+      0,
+      [
+       0,
+       5,
+       false
+      ],
+      null
+     ],
+     1500.0,
+     null
+    ],
+    "or",
+    [
+     false,
+     4,
+     [
+      0,
+      [
+       0,
+       5,
+       false
+      ],
+      null
+     ],
+     500.0,
+     null
+    ]
+   ],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Census_Ranking FROM city WHERE Status !=  \"Village\"",
+  "query_toks": [
+   "SELECT",
+   "Census_Ranking",
+   "FROM",
+   "city",
+   "WHERE",
+   "Status",
+   "!",
+   "=",
+   "``",
+   "Village",
+   "''"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "census_ranking",
+   "from",
+   "city",
+   "where",
+   "status",
+   "!",
+   "=",
+   "value"
+  ],
+  "question": "Show the census ranking of cities whose status are not \"Village\".",
+  "question_toks": [
+   "Show",
+   "the",
+   "census",
+   "ranking",
+   "of",
+   "cities",
+   "whose",
+   "status",
+   "are",
+   "not",
+   "``",
+   "Village",
+   "''",
+   "."
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        6,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [
+    [
+     false,
+     7,
+     [
+      0,
+      [
+       0,
+       3,
+       false
+      ],
+      null
+     ],
+     "\"Village\"",
+     null
+    ]
+   ],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ },
+ {
+  "db_id": "farm",
+  "query": "SELECT Census_Ranking FROM city WHERE Status !=  \"Village\"",
+  "query_toks": [
+   "SELECT",
+   "Census_Ranking",
+   "FROM",
+   "city",
+   "WHERE",
+   "Status",
+   "!",
+   "=",
+   "``",
+   "Village",
+   "''"
+  ],
+  "query_toks_no_value": [
+   "select",
+   "census_ranking",
+   "from",
+   "city",
+   "where",
+   "status",
+   "!",
+   "=",
+   "value"
+  ],
+  "question": "What are the census rankings of cities that do not have the status \"Village\"?",
+  "question_toks": [
+   "What",
+   "are",
+   "the",
+   "census",
+   "rankings",
+   "of",
+   "cities",
+   "that",
+   "do",
+   "not",
+   "have",
+   "the",
+   "status",
+   "``",
+   "Village",
+   "''",
+   "?"
+  ],
+  "sql": {
+   "from": {
+    "table_units": [
+     [
+      "table_unit",
+      0
+     ]
+    ],
+    "conds": []
+   },
+   "select": [
+    false,
+    [
+     [
+      0,
+      [
+       0,
+       [
+        0,
+        6,
+        false
+       ],
+       null
+      ]
+     ]
+    ]
+   ],
+   "where": [
+    [
+     false,
+     7,
+     [
+      0,
+      [
+       0,
+       3,
+       false
+      ],
+      null
+     ],
+     "\"Village\"",
+     null
+    ]
+   ],
+   "groupBy": [],
+   "having": [],
+   "orderBy": [],
+   "limit": null,
+   "intersect": null,
+   "union": null,
+   "except": null
+  }
+ }
+]
